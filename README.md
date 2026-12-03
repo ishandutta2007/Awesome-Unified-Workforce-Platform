@@ -72,81 +72,81 @@ The global Human Capital Management (HCM) and Workforce Management (WFM) softwar
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code/open-source workflow automation tool used to bridge open-source HRIS, Slack/Mattermost, email, and identity providers for Rippling-style onboarding automations.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative for building custom employee directories, applicant tracking tables, and internal People Ops databases.
 
-- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub_Stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
   Open-source project and workforce task management platform for coordinating cross-functional onboarding, IT provisioning, and HR operations.
 
-- **[Odoo (HR & Payroll Suite)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo (HR & Payroll Suite)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source ERP platform with integrated apps for employee directories, recruitment, time off, appraisals, timesheets, and payroll.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI platform for building self-hosted workforce analytics, headcount dashboards, and retention reporting over HR databases.
 
-- **[Cal.com](https://github.com/calcom/cal.diy)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.diy?style=social&color=white)](https://github.com/calcom/cal.diy/stargazers)  
+- **[Cal.com](https://github.com/calcom/cal.diy)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.diy?style=social&color=white)](https://github.com/calcom/cal.diy/stargazers)  
   Open-source scheduling infrastructure used by HR and recruiting teams for automated interview routing, round-robin panels, and workforce availability.
 
-- **[Directus](https://github.com/directus/directus)** [![GitHub stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
+- **[Directus](https://github.com/directus/directus)** [![GitHub_Stars](https://img.shields.io/github/stars/directus/directus?style=social&color=white)](https://github.com/directus/directus/stargazers)  
   Open-source data platform and headless CMS for building custom employee portals, internal intranets, and HR data workflows.
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   CNCF open-source identity and access management solution enabling centralized SSO, LDAP/Active Directory federation, and role-based workforce access.
 
-- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open-source Identity Provider (IdP) supporting SCIM provisioning, SSO, and automated user lifecycle workflows for IT/workforce onboarding and offboarding.
 
-- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   Open-source document signing and workflow platform ideal for self-hosted offer letters, NDAs, tax forms, and employee onboarding paperwork.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Cloud-native open-source identity infrastructure with multi-tenancy, B2B/workforce user management, audit trails, and self-service portals.
 
-- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
+- **[Snipe-IT](https://github.com/grokability/snipe-it)** [![GitHub_Stars](https://img.shields.io/github/stars/grokability/snipe-it?style=social&color=white)](https://github.com/grokability/snipe-it/stargazers)  
   Open-source IT asset and license management system widely used alongside HRIS tools to track employee laptops, hardware assignments, and offboarding returns.
 
-- **[ERPNext (Frappe HR)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[ERPNext (Frappe HR)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured open-source HR and payroll system built on the Frappe framework supporting multi-company payroll, shift scheduling, expense claims, and lifecycle workflows.
 
-- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
+- **[Dolibarr ERP & CRM](https://github.com/Dolibarr/dolibarr)** [![GitHub_Stars](https://img.shields.io/github/stars/Dolibarr/dolibarr?style=social&color=white)](https://github.com/Dolibarr/dolibarr/stargazers)  
   Lightweight open-source ERP & CRM for SMB employee management, expense reports, leave requests, and payroll basics.
 
-- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   Open-source IT asset management, helpdesk, and service desk software integrating with LDAP/HR directories to manage workforce hardware and lifecycle tickets.
 
-- **[Rallly](https://github.com/lukevella/rallly)** [![GitHub stars](https://img.shields.io/github/stars/lukevella/rallly?style=social&color=white)](https://github.com/lukevella/rallly/stargazers)  
+- **[Rallly](https://github.com/lukevella/rallly)** [![GitHub_Stars](https://img.shields.io/github/stars/lukevella/rallly?style=social&color=white)](https://github.com/lukevella/rallly/stargazers)  
   Open-source team scheduling and cross-timezone meeting coordination tool.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Popular open-source web-based time-tracking and workforce timesheet platform with multi-user permissions, project billing, and reporting APIs.
 
-- **[Horilla](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   Modern, free and open-source HRMS software built on Python/Django covering recruitment, onboarding, attendance, payroll, asset tracking, and performance.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Comprehensive open-source HRIS offering personnel information management (PIM), leave tracking, time & attendance, recruitment, and performance modules.
 
-- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   Simple, self-hosted open-source employee absence, vacation, and PTO tracking application with calendar syncing and approval workflows.
 
-- **[midPoint](https://github.com/Evolveum/midpoint)** [![GitHub stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[midPoint](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Open-source Identity Governance and Administration (IGA) platform connecting HR sources of truth directly to IT accounts, roles, and access policies.
 
-- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
+- **[MintHCM](https://github.com/minthcm/minthcm)** [![GitHub_Stars](https://img.shields.io/github/stars/minthcm/minthcm?style=social&color=white)](https://github.com/minthcm/minthcm/stargazers)  
   Open-source Human Capital Management system built on SuiteCRM focusing on recruitment, onboarding, employee records, and competency management.
 
-- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   Enterprise open-source system for managing digital identities, HR-to-IT provisioning rules, and role governance across enterprise directories.
 
-- **[OpenHRMS](https://github.com/CybroOdoo/OpenHRMS)** [![GitHub stars](https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white)](https://github.com/CybroOdoo/OpenHRMS/stargazers)  
+- **[OpenHRMS](https://github.com/CybroOdoo/OpenHRMS)** [![GitHub_Stars](https://img.shields.io/github/stars/CybroOdoo/OpenHRMS?style=social&color=white)](https://github.com/CybroOdoo/OpenHRMS/stargazers)  
   Open-source human resource management suite extending Odoo with biometric attendance, shift management, loan tracking, and end-to-end payroll processing.
 
-- **[Sentrifugo](https://github.com/Sentrifugo/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/Sentrifugo/sentrifugo?style=social&color=white)](https://github.com/Sentrifugo/sentrifugo/stargazers)  
+- **[Sentrifugo](https://github.com/Sentrifugo/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/Sentrifugo/sentrifugo?style=social&color=white)](https://github.com/Sentrifugo/sentrifugo/stargazers)  
   Free, configurable open-source Human Resource Management System featuring resource requisition, appraisal workflows, background checks, and analytics.
 
 **Frameworks for building custom systems**: Combine **Frappe HR** or **Horilla** (core HRIS & payroll), **midPoint** or **authentik** (HR-driven IT identity & SSO provisioning), **Snipe-IT** (employee hardware tracking), and **n8n** (automated onboarding/offboarding workflows) for a true open-source Rippling alternative.
